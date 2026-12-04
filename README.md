@@ -3,7 +3,8 @@
 <p align="center">Management Information Systems @ National Chengchi University</p>
 <p align="center">
   <a href="https://github.com/personalfinancialmanagementplatform/cosmetic-agent">BLINK AI</a> ·
-  <a href="https://github.com/nanachen00/nccu-belly-buddies">Belly Buddy</a>
+  <a href="https://github.com/sophia112306/rag-npc-game">NPC Storytelling RPG</a> ·
+  <a href="https://github.com/nanachen00/nccu-belly-buddies">Belly Buddies</a>
 </p>
 
 ---
@@ -12,10 +13,20 @@ I turn product ideas into working systems. My recent work covers agent workflows
 
 ## Featured work
 
-| Project | What it does | My work |
-| --- | --- | --- |
-| **[BLINK AI](https://github.com/personalfinancialmanagementplatform/cosmetic-agent)** · team project | A skincare consultation platform that connects member preferences, product search, knowledge retrieval, and generated answers. | Integrated agent workflows and APIs; worked on deployment, tracing slow or failed requests, performance improvements, and monitoring. [Source snapshot](https://github.com/nanachen00/cosmetic_agent). |
-| **[Belly Buddy](https://github.com/nanachen00/nccu-belly-buddies)** · personal fork | Helps NCCU students find restaurants and organize meal meetups. | Continuing a [team course project](https://github.com/gjc14/nccu-belly-buddies) in my own environment. Working on the independent deployment, sign-in, and meetup flows. |
+### 01 · [BLINK AI — Multi-Agent Skincare Platform](https://github.com/personalfinancialmanagementplatform/cosmetic-agent)
+
+**Team project · Sep 2025–present**  
+Co-developed a Python/FastAPI platform using Root Agent orchestration and BGE-M3/Neo4j GraphRAG. I debugged LLM routing through logs and improved skin-consult latency from **12.30s to 8.47s (31.1%)**. I also added cross-worker Redis state and tuned admission limits, raising success in a 20-request test from **60% to 100%**. The team's PoC user test reached **78.7% satisfaction (n=207)**. [My source snapshot](https://github.com/nanachen00/cosmetic_agent).
+
+### 02 · [LLM-Powered Interactive Storytelling RPG](https://github.com/sophia112306/rag-npc-game)
+
+**Team project · Sep 2026–present**  
+Co-developed a FastAPI gateway that routes eight NPC LoRA adapters over a shared Qwen2.5-7B-AWQ model via vLLM. I worked on Docker Compose runtime setup and server-authoritative turns with transactional state, idempotency, deterministic validation, and fail-closed output guards. API route tests verified five story endings.
+
+### 03 · [Belly Buddies — Campus Dining Database System](https://github.com/nanachen00/nccu-belly-buddies)
+
+**Team course project · Mar–Jun 2025; now continuing in my own fork**  
+Designed the ERD and implemented the PostgreSQL schema with Drizzle ORM in TypeScript, including foreign-key and many-to-many constraints. Built Node.js dining-group CRUD and session-authenticated membership join/leave flows with Better Auth. [Original team repository](https://github.com/gjc14/nccu-belly-buddies).
 
 ## How I work
 
